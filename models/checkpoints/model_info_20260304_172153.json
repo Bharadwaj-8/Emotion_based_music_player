@@ -1,0 +1,379 @@
+{
+  "timestamp": "2026-03-04 17:21:53",
+  "layers": 61,
+  "parameters": {
+    "trainable": 2992483,
+    "non_trainable": 906,
+    "total": 2993389
+  },
+  "input_shape": "(None, 48, 48, 1)",
+  "output_shape": "(None, 3)",
+  "layer_details": [
+    {
+      "name": "input_layer",
+      "class": "InputLayer",
+      "params": 0,
+      "output_shape": "Input layer"
+    },
+    {
+      "name": "conv2d",
+      "class": "Conv2D",
+      "params": 320,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "batch_normalization",
+      "class": "BatchNormalization",
+      "params": 128,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "activation",
+      "class": "Activation",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "conv2d_1",
+      "class": "Conv2D",
+      "params": 9248,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "batch_normalization_1",
+      "class": "BatchNormalization",
+      "params": 128,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "activation_1",
+      "class": "Activation",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "max_pooling2d",
+      "class": "MaxPooling2D",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dropout",
+      "class": "Dropout",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "conv2d_2",
+      "class": "Conv2D",
+      "params": 18496,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "batch_normalization_2",
+      "class": "BatchNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "activation_2",
+      "class": "Activation",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "conv2d_3",
+      "class": "Conv2D",
+      "params": 36928,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "batch_normalization_3",
+      "class": "BatchNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "activation_3",
+      "class": "Activation",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "max_pooling2d_1",
+      "class": "MaxPooling2D",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dropout_1",
+      "class": "Dropout",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "conv2d_4",
+      "class": "Conv2D",
+      "params": 73856,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "batch_normalization_4",
+      "class": "BatchNormalization",
+      "params": 512,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "activation_4",
+      "class": "Activation",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "conv2d_5",
+      "class": "Conv2D",
+      "params": 147584,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "batch_normalization_5",
+      "class": "BatchNormalization",
+      "params": 512,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "activation_5",
+      "class": "Activation",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "max_pooling2d_2",
+      "class": "MaxPooling2D",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dropout_2",
+      "class": "Dropout",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "reshape",
+      "class": "Reshape",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "reshape_1",
+      "class": "Reshape",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "multi_head_attention",
+      "class": "MultiHeadAttention",
+      "params": 527488,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "add_1",
+      "class": "Add",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "layer_normalization",
+      "class": "LayerNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense",
+      "class": "Dense",
+      "params": 66048,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_1",
+      "class": "Dense",
+      "params": 65664,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "add_2",
+      "class": "Add",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "layer_normalization_1",
+      "class": "LayerNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "multi_head_attention_1",
+      "class": "MultiHeadAttention",
+      "params": 527488,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "add_3",
+      "class": "Add",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "layer_normalization_2",
+      "class": "LayerNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_2",
+      "class": "Dense",
+      "params": 66048,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_3",
+      "class": "Dense",
+      "params": 65664,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "add_4",
+      "class": "Add",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "layer_normalization_3",
+      "class": "LayerNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "multi_head_attention_2",
+      "class": "MultiHeadAttention",
+      "params": 527488,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "add_5",
+      "class": "Add",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "layer_normalization_4",
+      "class": "LayerNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_4",
+      "class": "Dense",
+      "params": 66048,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_5",
+      "class": "Dense",
+      "params": 65664,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "add_6",
+      "class": "Add",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "layer_normalization_5",
+      "class": "LayerNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "multi_head_attention_3",
+      "class": "MultiHeadAttention",
+      "params": 527488,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "add_7",
+      "class": "Add",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "layer_normalization_6",
+      "class": "LayerNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_6",
+      "class": "Dense",
+      "params": 66048,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_7",
+      "class": "Dense",
+      "params": 65664,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "add_8",
+      "class": "Add",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "layer_normalization_7",
+      "class": "LayerNormalization",
+      "params": 256,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "global_average_pooling1d",
+      "class": "GlobalAveragePooling1D",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dropout_7",
+      "class": "Dropout",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_8",
+      "class": "Dense",
+      "params": 33024,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dropout_8",
+      "class": "Dropout",
+      "params": 0,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_9",
+      "class": "Dense",
+      "params": 32896,
+      "output_shape": "Unknown"
+    },
+    {
+      "name": "dense_10",
+      "class": "Dense",
+      "params": 387,
+      "output_shape": "Unknown"
+    }
+  ]
+}

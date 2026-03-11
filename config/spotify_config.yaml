@@ -1,0 +1,13 @@
+spotify:
+  client_id: "f5cd8eb82162442ebb5ff0cdef0286e5"
+  client_secret: "0d9d60786f7e4f3f96b859ebd3ea626a"
+  redirect_uri: "http://127.0.0.1:8888/callback"
+  scope: "user-read-playback-state user-modify-playback-state playlist-read-private"
+  
+playlists:
+  happy: "37i9dQZF1DX3rxVfibe1L0"  # Happy Hits
+  sad: "37i9dQZF1DX7qK8ma5wgG1"    # Sad Hour
+  angry: "37i9dQZF1EIhCQ7GxL3kYv"  # Angry Metal
+  
+cooldown_seconds: 10
+confidence_threshold: 0.6

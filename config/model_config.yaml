@@ -1,0 +1,40 @@
+model:
+  name: "Hybrid_CNN_Transformer"
+  input_size: [48, 48, 1]  # grayscale
+  num_classes: 3  # Happy, Sad, Angry
+  emotions: ["happy", "sad", "angry"]
+
+cnn_backbone:
+  conv_layers: 3
+  filters: [32, 64, 128]
+  kernel_sizes: [3, 3, 3]
+  pool_sizes: [2, 2, 2]
+  dropout_rate: 0.25
+
+transformer:
+  num_heads: 8
+  num_layers: 4
+  mlp_dim: 256
+  dropout_rate: 0.1
+
+training:
+  batch_size: 32
+  epochs: 50
+  learning_rate: 0.001
+  validation_split: 0.2
+  early_stopping_patience: 10
+  reduce_lr_patience: 5
+
+augmentation:
+  rotation_range: 20
+  width_shift_range: 0.2
+  height_shift_range: 0.2
+  horizontal_flip: True
+  brightness_range: [0.8, 1.2]
+
+paths:
+  train_dir: "dataset/train"
+  val_dir: "dataset/validation"
+  checkpoint_dir: "models/checkpoints"  # Directory to save trained model weights
+  model_architecture: "models/hybrid_cnn_transformer.py"  # Your model definition file
+  model_save_path: "models/saved_models/emotion_model.h5"
